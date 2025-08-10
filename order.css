@@ -1,0 +1,106 @@
+body {
+    background-color: white;
+
+}
+label {
+    color: #2C67B1;
+    /* display: block; */
+    margin-top: 10px;
+    font-weight: bold;
+    
+}
+h2 {
+    color: #2C67B1;
+    text-align: center;
+    font-size: 28px;
+    margin-bottom: 5px;
+}
+h4 {
+    color: #7AB8F5;
+    text-align: center;
+    margin-top: 0;
+}
+
+h3 {
+    color: #2C67B1;
+    margin-top: 20px;
+    margin-bottom: 5px;
+}
+h5 {
+    color: #2C67B1;
+    font-weight: normal;
+    margin: 5px 0;
+}
+button {
+    background-color: #E91E63;
+    width: 10%;
+    color: white;
+    border-radius: 5px;
+    height: 30px;
+    padding: 6px;
+    margin-left: 50%;
+    margin-top: 25px;
+}
+.Container {
+    max-width: 600px;
+    margin: 50px auto;
+    background-color: white;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0px 4px 12px  rgba(0,0,0,0.1);
+}
+input[type = "text"]{
+    width: 60%;
+    margin-left: 40px;
+}
+h5.ad{
+    margin-left: 33%;
+}
+h5.zip{
+margin-left: 33%;
+}
+h5.Country{
+margin-left: 65%;
+margin-top: -18px;
+margin-bottom: 30px;
+}
+h5.City{
+margin-left: 33%;
+}
+h5.Ad{
+    margin-left: 33%;
+}
+h5.State{
+margin-left: 65%;
+margin-top: -18px;
+}
+h5.order{
+    margin-left: 32%;
+}
+#name{
+    margin-left: 135px;
+}
+#email{
+    margin-left: 135px;
+}
+#order{
+    margin-left: 120px;
+}
+#contact{
+    margin-left: 67px;
+}
+#deli{
+    margin-left: 198px;
+}
+#del{
+    width: 29%;
+    margin-left: 195px;
+}
+#de{
+    width: 28%;
+    margin-left: 14px;
+}
+.required {
+    color: red;
+    margin-left: 4px;
+}

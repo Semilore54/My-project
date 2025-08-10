@@ -1,0 +1,93 @@
+/* ===== General Page Styling ===== */
+body {
+    background-color: #b455f0; /* bright violet-purple background */
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 100px;
+    color: #ffffff;
+}
+
+/* ===== Form Container ===== */
+.Container { 
+    width: 300px;
+    text-align: center;
+}
+
+/* ===== Headings ===== */
+h1 {
+    font-size: 22px;
+    margin-bottom: 5px;
+}
+h2 {
+    font-size: 18px;
+    margin-bottom: 20px;
+    color: #f1d0ff; 
+}
+
+/* ===== Labels ===== */
+label {
+    display: block;
+    text-align: left;
+    margin-top: 10px;
+    font-size: 14px;
+    color: #f1d0ff;
+}
+
+/* ===== Input Fields ===== */
+input[type="text"] {
+    width: 100%;
+    padding: 8px;
+    border: none;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.4);
+    background: transparent;
+    color: white;
+    margin-bottom: 15px;
+}
+
+/* ===== Sign In Button ===== */
+.button-link {
+    width: 100%;
+    padding: 10px;
+    background-color: #f4e04d; /* yellow */
+    border: none;
+    border-radius: 4px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 5px;
+}
+.button-link:hover {
+    background-color: #e6d23f; /* darker yellow on hover */
+}
+
+/* ===== Remember Me & Forgot Password ===== */
+.remember {
+    margin-top: 10px;
+}
+label[for="remember"] {
+    display: inline-block;
+    text-align: left;
+    font-size: 14px;
+    margin-right: 10px;
+    color: #f8e98e;
+}
+
+/* ===== Divider ===== */
+h5 {
+    color: #f1d0ff;
+    font-weight: normal;
+    margin: 20px 0;
+}
+
+/* ===== Social Buttons ===== */
+.lighter {
+    background-color: white;
+    color: black;
+    border: none;
+    padding: 8px 0;
+    width: 48%;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
